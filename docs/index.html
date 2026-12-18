@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retail Demand Lab</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="data/data.js"></script>
+<script defer src="dashboard.js"></script>
+</head>
+<body>
+<main class="shell">
+<header>
+  <p class="eyebrow">UCI ONLINE RETAIL / FORECAST EVALUATION</p>
+  <h1>Retail Demand Lab</h1>
+  <p>Explore next-week unit sales forecasts and see where they missed on historical orders.</p>
+  <a class="download" href="data/product_week.csv" download>Download analysis data ↓</a>
+</header>
+<section class="toolbar" aria-label="Dashboard filters">
+  <label>Product<select id="product"></select></label>
+  <label>Forecast method<select id="method"></select></label>
+</section>
+<section id="metrics" class="metrics" aria-label="Holdout metrics" aria-live="polite"></section>
+<section class="card">
+  <div class="card-heading"><div><h2>Actual vs. forecast</h2><p id="period"></p></div>
+  <div class="legend"><span>Actual units</span><span>Forecast units</span></div></div>
+  <canvas id="chart" role="img" aria-label="Weekly actual and predicted units. Exact values are available in the data table."></canvas>
+  <details><summary>Weekly chart values</summary><div class="scroll"><table id="weekly"></table></div></details>
+</section>
+<div class="split">
+  <section class="card"><h2>Where forecasts missed</h2><p>Products ranked by average absolute error during the holdout.</p>
+    <div class="scroll"><table id="errors"></table></div>
+  </section>
+  <section class="card"><h2>Next-week forecast</h2><p id="next-week"></p>
+    <div class="scroll"><table id="next"></table></div>
+  </section>
+</div>
+<footer>Historical UK sales only. Observed orders are a proxy for demand. Source: <a href="https://doi.org/10.24432/C5BW33">UCI Online Retail (CC BY 4.0)</a>.</footer>
+</main>
+</body>
+</html>

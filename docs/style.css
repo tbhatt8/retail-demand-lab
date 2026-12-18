@@ -1,0 +1,34 @@
+:root{font-family:Inter,system-ui,sans-serif;color:#192e2c;background:#edf3ee;line-height:1.5;--muted:#50635d;--rule:#dce5dd;--teal:#126b60;--orange:#ad4d20}
+*{box-sizing:border-box}
+body{margin:0}
+.shell{max-width:1220px;margin:auto;padding:26px 28px}
+header{background:#163d38;color:#fff;padding:35px 38px;border-radius:20px;position:relative}
+header p{margin:8px 0;color:#dfede4}
+.eyebrow{font-size:.72rem;letter-spacing:.15em;font-weight:750}
+h1,h2,p{margin:0}
+h1{font-family:Georgia,serif;font-size:clamp(2.5rem,6vw,4.6rem);font-weight:500;line-height:1.06;margin:.25em 0 .12em}
+h2{font-size:1.16rem}
+.download{display:inline-block;margin-top:18px;color:#fff;border:1px solid #a7c5b7;border-radius:8px;padding:7px 11px;font-size:.86rem;text-decoration:none}
+.download:hover{background:#28544c}
+.toolbar{display:flex;gap:16px;margin:17px 0}
+label{display:grid;gap:5px;font-size:.81rem;font-weight:700;min-width:0}
+select{font:inherit;max-width:100%;background:#fff;color:inherit;border:1px solid #b5c8bc;border-radius:8px;padding:9px 30px 9px 11px;min-width:0}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.metric,.card{background:white;border:1px solid var(--rule);border-radius:13px;padding:16px}
+.metric span{display:block;color:var(--muted);font-size:.8rem}
+.metric strong{display:block;font-size:1.65rem;font-variant-numeric:tabular-nums}
+.card p,.card summary{color:var(--muted);font-size:.84rem}
+.card-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.legend{display:flex;gap:15px;font-size:.78rem}
+.legend span:before{display:inline-block;content:"";width:15px;border-top:3px solid var(--teal);margin-right:5px;vertical-align:middle}
+.legend span+span:before{border-top:3px dashed var(--orange)}
+canvas{width:100%;height:265px;display:block;margin:8px 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:.8rem;margin-top:8px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:8px;border-bottom:1px solid var(--rule)}
+th:first-child,td:first-child{text-align:left}
+thead th{color:var(--muted);vertical-align:bottom}
+footer{padding:16px 0;color:var(--muted);font-size:.8rem}
+footer a{color:var(--teal)}
+@media(max-width:700px){.shell{padding:12px}.split{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}header{padding:22px}.toolbar{flex-wrap:wrap}}

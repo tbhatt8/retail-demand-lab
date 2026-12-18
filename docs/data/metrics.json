@@ -1,0 +1,49 @@
+{
+  "raw_rows": 541909,
+  "excluded_by_policy": 83660,
+  "exact_duplicates_removed": 4764,
+  "eligible_rows": 453485,
+  "cohort_transaction_rows": 78716,
+  "sku_count": 120,
+  "historical_weeks": 52,
+  "validation_start": "2011-08-29",
+  "test_start": "2011-10-10",
+  "test_end": "2011-11-28",
+  "forecast_week": "2011-12-05",
+  "selected_model": "four_week_mean",
+  "validation_metrics": {
+    "last_week": {
+      "mae": 171.3347222222222,
+      "wape": 0.696734366528104,
+      "bias": -0.050306117838424
+    },
+    "four_week_mean": {
+      "mae": 142.75208333333333,
+      "wape": 0.5805027787818543,
+      "bias": -0.06215265226820893
+    },
+    "boosted_trees": {
+      "mae": 146.61775348824813,
+      "wape": 0.5962225652422886,
+      "bias": -0.03887686566288042
+    }
+  },
+  "holdout_metrics": {
+    "last_week": {
+      "mae": 188.62708333333333,
+      "wape": 0.734341480427104,
+      "bias": 0.013001285529479989
+    },
+    "four_week_mean": {
+      "mae": 156.80364583333332,
+      "wape": 0.610450097529918,
+      "bias": -0.017756122486222124
+    },
+    "boosted_trees": {
+      "mae": 158.87940454686594,
+      "wape": 0.6185312049709492,
+      "bias": -0.1429575212457095
+    }
+  },
+  "holdout_rows": 960
+}
