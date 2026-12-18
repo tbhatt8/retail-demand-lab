@@ -1,13 +1,11 @@
 # Retail Demand Lab
 
-**Can a boosted model beat simple sales baselines for next-week SKU forecasting?**
+I wanted to see if a machine learning model could predict next week's sales
+better than looking at the last few weeks. I used Python and SQL to turn
+historical orders into weekly sales data for 120 products, then built a
+dashboard to see which forecasts were close and which ones were off.
 
-This project turns UCI Online Retail transactions into weekly forecasts for
-120 UK-market products. It includes a reproducible Python/SQL pipeline,
-a held-out model comparison, and an interactive dashboard for inspecting
-forecast errors by product.
-
-[Dashboard source](docs/index.html) ·
+[Open the dashboard](https://tbhatt8.github.io/retail-demand-lab/) ·
 [Download the Tableau-ready data](docs/data/product_week.csv) ·
 [Inspect the SQL](sql/features.sql)
 
@@ -19,11 +17,11 @@ forecast errors by product.
 | **Trailing four-week mean** | **156.80** | **61.05%** | **−1.78%** |
 | Histogram gradient boosting | 158.88 | 61.85% | −14.30% |
 
-The trailing mean was selected on the six-week validation window and also
-had the lowest MAE on the eight-week holdout. It reduced MAE by **16.9%**
-relative to last week's sales. Boosting was competitive on absolute error
-but systematically underpredicted during the holdout. The remaining error
-is substantial, so forecasts are best used to prioritize review.
+The four-week average had the lowest error on both the validation period
+and the eight-week holdout. On the holdout, it reduced average absolute
+error by **16.9%** compared with using last week's sales. Gradient boosting
+came close on average error, but it tended to predict fewer units than
+actually sold. I'd use these forecasts to flag products worth a closer look.
 
 ## Data and methodology
 
