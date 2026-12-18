@@ -13,7 +13,7 @@
 <header>
   <p class="eyebrow">UCI ONLINE RETAIL / FORECAST EVALUATION</p>
   <h1>Retail Demand Lab</h1>
-  <p>Explore next-week unit sales forecasts and see where they missed on historical orders.</p>
+  <p>Pick a product to see what each model predicted, what actually sold, and where the forecasts were off.</p>
   <a class="download" href="data/product_week.csv" download>Download analysis data ↓</a>
 </header>
 <section class="toolbar" aria-label="Dashboard filters">
@@ -28,7 +28,7 @@
   <details><summary>Weekly chart values</summary><div class="scroll"><table id="weekly"></table></div></details>
 </section>
 <div class="split">
-  <section class="card"><h2>Where forecasts missed</h2><p>Products ranked by average absolute error during the holdout.</p>
+  <section class="card"><h2>Where forecasts missed</h2><p>The products with the biggest misses, on average, across the test weeks.</p>
     <div class="scroll"><table id="errors"></table></div>
   </section>
   <section class="card"><h2>Next-week forecast</h2><p id="next-week"></p>
